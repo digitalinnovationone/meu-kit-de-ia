@@ -54,7 +54,7 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Toda semana eu pesquiso temas de cibersegurança para estudar. Vale a pena usar a IA porque ela me ajuda a delimitar o tema e a resumir os tópicos.
 
 ### Meus Atalhos
 
