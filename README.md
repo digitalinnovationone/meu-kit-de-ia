@@ -54,14 +54,14 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+_Reformular o perfil profissional da Ana Lígia no LinkedIn_
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+_CA Ana Lígia possui 15 anos de experiência, com passagem por Fast Shop, Samsung, Editora Abril, IT Marketing e Green Exportação e Importação. Busca novas oportunidades profissionais._
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+A Ana Lígia possui 15 anos de experiência, com passagem por Fast Shop, Samsung, Editora Abril, IT Marketing e Green Exportação e Importação. Busca novas oportunidades profissionais..
 ```
 
 ```text
@@ -71,17 +71,17 @@ Cole aqui o seu segundo atalho, já adaptado.
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+ChatGPT, informações profissionais e histórico de experiências da Ana Lígia.
 ```
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+_CNão inventar experiências, resultados, competências ou qualificações. Validar informações antes de incluí-las._
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+_Ter um perfil profissional consistente, estratégico e atrativo para recrutadores, com título, resumo e experiências revisados.._
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+_FOI fácil, porque é algo que eu ja fato normalmente no dia a dia.._
